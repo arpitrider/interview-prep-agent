@@ -1,0 +1,20 @@
+# Java
+/target/
+
+# Python
+__pycache__/
+.venv/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+
+# Env
+.env
